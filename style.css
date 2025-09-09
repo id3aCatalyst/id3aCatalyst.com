@@ -20,7 +20,7 @@ body {
 
 /* ===== HEADER STYLES ===== */
 .header {
-    background: linear-gradient(135deg, #87CEEB 0%, #1e3a8a 100%);
+    background: linear-gradient(135deg, #d4e8f5 0%, #0077b6 50%, #002e5d 100%);
     padding: 40px 0;
     text-align: center;
     color: white;
@@ -41,15 +41,15 @@ body {
 }
 
 .id-text {
-    color: #1e40af;
+    color: #002e5d;
 }
 
 .three-orange {
-    color: #FF6B35;
+    color: #e57200;
 }
 
 .catalyst-text {
-    color: #1e40af;
+    color: #002e5d;
 }
 
 .molecular-structure {
@@ -57,15 +57,15 @@ body {
 }
 
 .molecule.orange {
-    fill: #FF6B35;
+    fill: #e57200;
 }
 
 .molecule.blue {
-    fill: #1e40af;
+    fill: #002e5d;
 }
 
 .bond {
-    stroke: #1e40af;
+    stroke: #002e5d;
     stroke-width: 2;
 }
 
@@ -80,14 +80,16 @@ body {
 .secondary-tagline {
     font-size: 1.1rem;
     font-weight: 400;
-    color: #e5e7eb;
+    color: #0077b6;
     margin: 5px 0;
     letter-spacing: 0.5px;
+    text-shadow: 0 0 10px rgba(0, 119, 182, 0.6);
+    text-transform: uppercase;
 }
 
 /* ===== HERO SECTION ===== */
 .hero {
-    background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+    background: linear-gradient(135deg, #002e5d 0%, #0077b6 100%);
     padding: 60px 0;
     text-align: center;
     color: white;
@@ -109,13 +111,14 @@ body {
     font-size: 1.3rem;
     font-weight: 400;
     margin-bottom: 40px;
-    color: #FF6B35;
+    color: #e57200;
     font-style: italic;
 }
 
 .video-container {
-    max-width: 600px;
-    margin: 40px auto;
+    max-width: 100%;
+    width: 100%;
+    margin: 40px 0;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
@@ -128,7 +131,7 @@ body {
 }
 
 .video-fallback {
-    background: #1e3a8a;
+    background: #002e5d;
     padding: 100px 20px;
     color: white;
     font-size: 1.5rem;
@@ -157,7 +160,7 @@ body {
 .section-headline {
     font-size: 2.5rem;
     font-weight: bold;
-    color: #1e40af;
+    color: #002e5d;
     margin-bottom: 30px;
 }
 
@@ -201,7 +204,7 @@ body {
 
 .value-prop h3 {
     font-size: 1.4rem;
-    color: #1e40af;
+    color: #002e5d;
     margin-bottom: 15px;
     font-weight: 600;
 }
@@ -213,7 +216,7 @@ body {
 
 /* ===== HOW IT WORKS SECTION ===== */
 .how-it-works {
-    background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+    background: linear-gradient(135deg, #002e5d 0%, #0077b6 100%);
     padding: 80px 0;
     color: white;
     text-align: center;
@@ -240,7 +243,7 @@ body {
 .step-number {
     width: 60px;
     height: 60px;
-    background: #FF6B35;
+    background: #e57200;
     color: white;
     border-radius: 50%;
     display: flex;
@@ -264,7 +267,7 @@ body {
 
 /* ===== CALL TO ACTION SECTION ===== */
 .cta {
-    background: white;
+    background: #d4e8f5;
     padding: 80px 0;
 }
 
@@ -277,7 +280,7 @@ body {
 .cta-headline {
     font-size: 2.5rem;
     font-weight: bold;
-    color: #1e40af;
+    color: #002e5d;
     margin-bottom: 20px;
 }
 
@@ -290,7 +293,7 @@ body {
 
 /* ===== FORM STYLES ===== */
 .form-section {
-    background: #f8fafc;
+    background: white;
     padding: 50px 40px;
     border-radius: 12px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
@@ -299,7 +302,7 @@ body {
 
 .form-headline {
     font-size: 1.8rem;
-    color: #1e40af;
+    color: #002e5d;
     margin-bottom: 30px;
     text-align: center;
 }
@@ -341,12 +344,12 @@ body {
 .form-group select:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #FF6B35;
-    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+    border-color: #e57200;
+    box-shadow: 0 0 0 3px rgba(229, 114, 0, 0.1);
 }
 
 .submit-btn {
-    background: #FF6B35;
+    background: #e57200;
     color: white;
     border: none;
     padding: 15px 40px;
@@ -360,13 +363,13 @@ body {
 }
 
 .submit-btn:hover {
-    background: #e55a2b;
+    background: #cc6600;
     transform: translateY(-2px);
 }
 
 /* ===== FOOTER STYLES ===== */
 .footer {
-    background: #1e3a8a;
+    background: #002e5d;
     color: white;
     padding: 60px 0 40px 0;
 }
@@ -401,8 +404,8 @@ body {
 }
 
 .footer-links a:hover {
-    background: #FF6B35;
-    border-color: #FF6B35;
+    background: #e57200;
+    border-color: #e57200;
 }
 
 .footer-info p {
@@ -509,7 +512,7 @@ button:focus,
 input:focus,
 select:focus,
 textarea:focus {
-    outline: 2px solid #FF6B35;
+    outline: 2px solid #e57200;
     outline-offset: 2px;
 }
 
